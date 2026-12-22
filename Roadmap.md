@@ -1,0 +1,37 @@
+# Union 2.1 路线图
+
+[返回首页](https://github.com/Phenol1145/Union/wiki) · [安装已发布的 2.0.0](https://github.com/Phenol1145/Union/wiki/Installation) · [实现总览 #63](https://github.com/Phenol1145/Union/issues/63) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
+
+**以下是 2.1 的目标。** 具体进度以链接中的 GitHub 议题为准，下载内容以[正式发行版](https://github.com/Phenol1145/Union/releases)为准。
+
+## 从 UniGateway 开始
+
+2.0.0 已有命令行和本机管理网页，两者随同一个包交付。用户在 VS Code 中仍按需安装多个扩展。2.1 计划把首次下载、组件选择和后续恢复连起来，让用户只安装自己要用的部分。
+
+| 入口 | 2.1 计划支持的工作 |
+| --- | --- |
+| [UniGateway CLI #98](https://github.com/Phenol1145/Union/issues/98) | 无需图形环境即可安装、运行、诊断和回退两个引擎 |
+| [UniGateway 管理 UI #99](https://github.com/Phenol1145/Union/issues/99) | 单独选装管理界面，查看软件包、服务、健康、路由及授权 |
+| [Union 独立工作台 #110](https://github.com/Phenol1145/Union/issues/110) | 延续 OneLook 的独立应用定位，无需 VS Code 或管理 UI 就能打开工作区，使用导图、表格、文献和计算等 18 个模块 |
+| [VS Code 单宿主 #65](https://github.com/Phenol1145/Union/issues/65) | 在编辑器中只装一个 Union 扩展，按工作区选择子插件，按需加载功能 |
+
+两个界面互相独立。用户可以只用 CLI、加装任一界面，或同时安装两者。工作台使用业务权限，管理界面使用管理权限。关闭或移除界面时，后台任务应继续运行。
+
+[首次引导 #112](https://github.com/Phenol1145/Union/issues/112) 覆盖用户手中只有初始下载物的情况，包括离线、已有实例、中途退出和恢复。[分包交付 #100](https://github.com/Phenol1145/Union/issues/100) 负责验证旧版迁移与回退。[多平台适配 #113](https://github.com/Phenol1145/Union/issues/113) 跟踪 macOS、Windows 和 Linux 各架构的实际运行情况。
+
+## 验证顺序
+
+[GitHub Actions 分组测试 #114](https://github.com/Phenol1145/Union/issues/114) 先建立两个可以分别运行的基本功能子组，再接入性能与安全测试。操作系统和处理器架构作为各组的运行维度。
+
+| 测试组 | 独立核查内容 |
+| --- | --- |
+| [基本功能 · 引擎本体](https://github.com/Phenol1145/Union/issues/123) | 网关、命令行、管理界面、双引擎运行和跨引擎交接 |
+| [基本功能 · 插件](https://github.com/Phenol1145/Union/issues/124) | 18 个模块、独立工作台、VS Code、工作流与 MCP 入口 |
+| [性能](https://github.com/Phenol1145/Union/issues/119) | 相同环境下比较启动、响应、吞吐和资源占用 |
+| [安全](https://github.com/Phenol1145/Union/issues/120) | 授权与撤销、工作区隔离、包完整性、日志脱敏和自动化权限 |
+
+计划按同一提交和候选包核对必要测试。未运行、被跳过或没有真实宿主的项目须注明原因。Gemini 可直接提交并用完整 SHA 回链议题，负责实现、举证与修复。GPT / Codex 在独立验收单记录复验结果。
+
+## 参与反馈
+
+任何用户都可以[提交 Issue](https://github.com/Phenol1145/Union/issues/new/choose) 反馈。目前仅仓库协作者可以提交 Pull Request，暂不接受外部 PR。请阅读[协作守则](https://github.com/Phenol1145/Union/blob/main/COLLABORATION.md)。如果建议已有对应议题，直接在原单描述使用场景和期望行为即可。
