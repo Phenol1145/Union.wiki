@@ -4,7 +4,7 @@
 
 在表格里写一次公式，在导图里引用它，最后把导图交给没有你资料库的人。Union 想让这几步都简单。编辑时可以复用同一份数据，交付时把需要的内容放进文件。
 
-[安装与回退](https://github.com/Phenol1145/Union/wiki/Installation) · [按用途找功能](#按用途找功能) · [2.1 路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) · [远期交互引擎](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)
+[安装与回退](https://github.com/Phenol1145/Union/wiki/Installation) · [按用途找功能](#按用途找功能) · [发布路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) · [2.2 交互引擎](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)
 
 ## 现在有哪些入口
 
@@ -12,7 +12,7 @@
 | --- | --- |
 | [已发布的 2.0.0](https://github.com/Phenol1145/Union/releases/tag/v2.0.0) | Apple 芯片 Mac 的 UniGateway 包含命令行和本机管理网页。VS Code 另装扩展。UniMap 也有独立 Web 前端。 |
 | [2.1 计划](https://github.com/Phenol1145/Union/issues/63) | 从 UniGateway 开始，可只用命令行，也可分别选装管理界面和完整的 Union 独立工作台。VS Code 计划改成一个宿主按需加载子插件。 |
-| [2.1 交付之后](https://github.com/Phenol1145/Union/issues/146) | 最后增加可选的 UniInteractionEngine，负责桌宠、鼠标跟随、语音和受控桌面操作。当前版本没有这项常驻服务。 |
+| [2.2 计划](https://github.com/Phenol1145/Union/milestone/1) | 2.1 交付后开发可选的 UniInteractionEngine，负责桌宠、鼠标跟随、语音和受控桌面操作。当前版本没有这项常驻服务。 |
 
 ## 一次操作由谁处理
 

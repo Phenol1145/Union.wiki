@@ -10,8 +10,8 @@ Union 把资料检索、表格、导图、文献批注和计算任务放在同�
 | 在 VS Code 里编辑导图、使用表格或恢复草稿 | [安装 VSIX](https://github.com/Phenol1145/Union/wiki/Installation) · [日常编辑](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/vscode-editing.md) |
 | 了解一份资料如何变成可独立打开的文件 | [三种数据形态](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/three-forms.md) · [单元格与制品](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/unique-cells.md) |
 | 配置工作流、预览修改后再写回 | [双向工作流试点](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/workflow-pilot.md) · [Activepieces 联调](https://github.com/Phenol1145/Union/blob/v2.0.0/deploy/activepieces/transfer.md) |
-| 了解独立工作台、可选界面和多平台计划 | [Union 2.1 路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) |
-| 了解桌宠、鼠标跟随、语音和 Computer Use 的权限设计 | [UniInteractionEngine 远期规划](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)，排在 2.1 交付之后 |
+| 了解独立工作台、可选界面和多平台计划 | [Union 发布路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) |
+| 了解桌宠、鼠标跟随、语音和 Computer Use 的权限设计 | [Union 2.2 · UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine) · [2.2 里程碑](https://github.com/Phenol1145/Union/milestone/1) |
 | 了解一个大学生和 AI 如何一起做这个项目 | [我和 AI 是怎么开发 Union 的](https://github.com/Phenol1145/Union/wiki/How-Union-Is-Built) |
 
 ## 先分清管理和编辑

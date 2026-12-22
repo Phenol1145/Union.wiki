@@ -1,6 +1,6 @@
-# UniInteractionEngine · 常驻交互引擎规划
+# Union 2.2 · UniInteractionEngine 常驻交互引擎
 
-**当前只有设计和议题，尚未开发。** UniInteractionEngine 排在 Union 2.1 之后，最后构建。现在安装 Union 无需为它开启任何权限。
+**目标版本为 [Union 2.2](https://github.com/Phenol1145/Union/milestone/1)，发布日期待定。** 目前只有设计和议题。2.1 交付并通过验收后才能开工。现在安装 Union 无需为它开启任何权限。
 
 [架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features) · [Gemini 实现总单 #146](https://github.com/Phenol1145/Union/issues/146) · [GPT 独立验收 #147](https://github.com/Phenol1145/Union/issues/147)
 

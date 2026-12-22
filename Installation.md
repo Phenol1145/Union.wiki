@@ -1,6 +1,6 @@
 # Union 2.0.0 安装与回退
 
-[返回首页](https://github.com/Phenol1145/Union/wiki) · [查看正式发行版](https://github.com/Phenol1145/Union/releases/tag/v2.0.0) · [2.1 规划](https://github.com/Phenol1145/Union/wiki/Roadmap)
+[返回首页](https://github.com/Phenol1145/Union/wiki) · [查看正式发行版](https://github.com/Phenol1145/Union/releases/tag/v2.0.0) · [发布路线图](https://github.com/Phenol1145/Union/wiki/Roadmap)
 
 **适用平台**　UniGateway 2.0.0 的预构建下载包适用于 Apple 芯片 Mac（macOS arm64）。本版没有发布 Intel Mac、Windows 或 Linux 的网关二进制包。运行时与两个引擎的签名离线包已经随附，无需预装 Node.js、开发工具或 VS Code。启动程序尚无 Apple Developer ID 签名或公证，请遵循本机运行策略。
 

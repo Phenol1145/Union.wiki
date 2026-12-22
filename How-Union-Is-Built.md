@@ -46,4 +46,4 @@
 
 Union 也受益于其他开源作者的工作。UniMap 在 OneLook 的基础上开发，相关项目、作者和许可列在[来源与许可说明](https://github.com/Phenol1145/Union/blob/v2.0.0/THIRD_PARTY_NOTICES.md)里。
 
-[返回 Wiki 首页](https://github.com/Phenol1145/Union/wiki) · [2.1 路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) · [协作守则](https://github.com/Phenol1145/Union/blob/main/COLLABORATION.md)
+[返回 Wiki 首页](https://github.com/Phenol1145/Union/wiki) · [发布路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) · [协作守则](https://github.com/Phenol1145/Union/blob/main/COLLABORATION.md)

@@ -1,10 +1,10 @@
-# Union 2.1 路线图
+# Union 发布路线图
 
 [返回首页](https://github.com/Phenol1145/Union/wiki) · [安装已发布的 2.0.0](https://github.com/Phenol1145/Union/wiki/Installation) · [实现总览 #63](https://github.com/Phenol1145/Union/issues/63) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
 
-**本页先列出 2.1 的目标，末尾单列交付后的计划。** 具体进度以链接中的 GitHub 议题为准，下载内容以[正式发行版](https://github.com/Phenol1145/Union/releases)为准。当前功能请看[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
+**先交付 2.1，再开发 2.2。** 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
 
-## 从 UniGateway 开始
+## Union 2.1 · 从 UniGateway 开始
 
 2.0.0 已有命令行和本机管理网页，两者随同一个包交付。用户在 VS Code 中仍按需安装多个扩展。2.1 计划把首次下载、组件选择和后续恢复连起来，让用户只安装自己要用的部分。
 
@@ -19,7 +19,7 @@
 
 [首次引导 #112](https://github.com/Phenol1145/Union/issues/112) 覆盖用户手中只有初始下载物的情况，包括离线、已有实例、中途退出和恢复。[分包交付 #100](https://github.com/Phenol1145/Union/issues/100) 负责验证旧版迁移与回退。[多平台适配 #113](https://github.com/Phenol1145/Union/issues/113) 跟踪 macOS、Windows 和 Linux 各架构的实际运行情况。
 
-## 验证顺序
+### 验证顺序
 
 [GitHub Actions 分组测试 #114](https://github.com/Phenol1145/Union/issues/114) 先建立两个可以分别运行的基本功能子组，再接入性能与安全测试。操作系统和处理器架构作为各组的运行维度。
 
@@ -32,9 +32,9 @@
 
 计划按同一提交和候选包核对必要测试。未运行、被跳过或没有真实宿主的项目须注明原因。Gemini 可直接提交并用完整 SHA 回链议题，负责实现、举证与修复。GPT / Codex 在独立验收单记录复验结果。
 
-## 2.1 交付之后
+## Union 2.2 · UniInteractionEngine
 
-[UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine) 是最后安排开发的独立交互引擎。只有 2.1 完成交付、[首轮验收 #64](https://github.com/Phenol1145/Union/issues/64) 明确通过并核对交付记录后，才进入实现。先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。安装 2.1 不会启动这项服务。
+[2.2 里程碑](https://github.com/Phenol1145/Union/milestone/1)跟踪[独立交互引擎](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)的实现与验收。发布日期待定。只有 2.1 完成交付、[首轮验收 #64](https://github.com/Phenol1145/Union/issues/64) 明确通过并核对交付记录后，才进入实现。先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。安装 2.1 不会启动这项服务。
 
 [Gemini 实现树 #146](https://github.com/Phenol1145/Union/issues/146) · [GPT 独立验收树 #147](https://github.com/Phenol1145/Union/issues/147)
 
