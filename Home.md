@@ -1,3 +1,5 @@
+<img align="right" src="https://raw.githubusercontent.com/Phenol1145/Union/main/docs/public/union.svg" width="88" height="88" alt="Union">
+
 # Union 使用指南
 
 Union 把资料检索、表格、导图、文献批注和计算任务放在同一个工作区中。**第一次使用，请先看 [2.0.0 安装与回退](https://github.com/Phenol1145/Union/wiki/Installation)**。本页区分已发布的功能和正在规划的 2.1 版本。
@@ -9,6 +11,7 @@ Union 把资料检索、表格、导图、文献批注和计算任务放在同�
 | 了解一份资料如何变成可独立打开的文件 | [三种数据形态](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/three-forms.md) · [单元格与制品](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/unique-cells.md) |
 | 配置工作流、预览修改后再写回 | [双向工作流试点](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/workflow-pilot.md) · [Activepieces 联调](https://github.com/Phenol1145/Union/blob/v2.0.0/deploy/activepieces/transfer.md) |
 | 了解独立工作台、可选界面和多平台计划 | [Union 2.1 路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) |
+| 了解一个大学生和 AI 如何一起做这个项目 | [我和 AI 是怎么开发 Union 的](https://github.com/Phenol1145/Union/wiki/How-Union-Is-Built) |
 
 ## 先分清管理和编辑
 
