@@ -42,7 +42,7 @@
 
 - **UniGateway 前端选择**　在交互式启动时，如果尚未安装图形前端，即使引擎已经就绪，也会提示一次。可以选择管理 UI、Union 独立工作台、VS Code 扩展，或选择“继续使用命令行，不再提示”。之后可主动改选。安装前会请求确认。无桌面环境、脚本和健康检查不会等待输入。[实现 #193](https://github.com/Phenol1145/Union/issues/193) · [专题验收 #194](https://github.com/Phenol1145/Union/issues/194)。
 - **[UniGateway 凭据管理](https://github.com/Phenol1145/Union/wiki/Gateway-Credentials)**　自有加密库存储 API Key 与邮箱凭据，用户按设备选择是否使用系统快捷解锁。没有交互引擎也能管理凭据。[实现 #181](https://github.com/Phenol1145/Union/issues/181) · [专题验收 #182](https://github.com/Phenol1145/Union/issues/182)。
-- **[UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)**　先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。交互引擎不能替用户解锁凭据库。[实现 #146](https://github.com/Phenol1145/Union/issues/146) · [专题验收入口](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine#怎样排期)。
+- **[UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)**　先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。[人格化对话与执行会话分开](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine#设计原则)，本机急停、结束对话与取消任务分别处理。交互引擎不能替用户解锁凭据库。[实现 #146](https://github.com/Phenol1145/Union/issues/146) · [专题验收入口](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine#怎样排期)。
 
 ## Union 2.3 · 便携分片主库与自定义证明内核
 
