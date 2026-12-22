@@ -4,6 +4,10 @@
 
 把主库放在自己的云盘，在一台空白电脑上打开它。Union 先读一份小索引。打开一个课题时，只取这条记录和当前可见的关系。点开表格的一段数据，再取相应的轴和数值。想检查一条结论时，才取它依赖的定义、数据和证明材料。用户可以在出门前选定一项工作，看到预计下载量、依赖和缺项，确认后固定供离线使用。
 
+### 换机先恢复偏好，再接入主库
+
+[UniGateway Seed 换机引导](https://github.com/Phenol1145/Union/wiki/Gateway-Seed)把配置、主库入口和用户选择的可移植凭据保存到单个加密文件。可一键选择全部符合条件的条目，导出前一次确认。Seed 与主库分开保管，普通的主库搬迁不携带密钥。新设备先离线核对并恢复，再授权取回根索引，按需读取分片。内核选择可恢复，执行信任和设备权限须另行确认。
+
 ## 1. 一个库，三个视角
 
 | 视角 | 负责回答 | 有意保留的边界 |
@@ -187,5 +191,6 @@ GraphDB 保存命题“这个有序整数切片的每个前缀和都非负”，
 | I · 独立证明内核插件与每库默认选项 | [#213](https://github.com/Phenol1145/Union/issues/213) | [#214](https://github.com/Phenol1145/Union/issues/214) | H |
 | J · GraphDB、TensorDB 与证明的联合读写 | [#215](https://github.com/Phenol1145/Union/issues/215) | [#216](https://github.com/Phenol1145/Union/issues/216) | C、D、E、I |
 | K · 旧库迁移、完整性比较与回退 | [#217](https://github.com/Phenol1145/Union/issues/217) | [#218](https://github.com/Phenol1145/Union/issues/218) | C、D、H |
-| L · 性能、流量、故障与授权分组验收 | [#219](https://github.com/Phenol1145/Union/issues/219) | [#220](https://github.com/Phenol1145/Union/issues/220) | F、G、J、K |
+| N · UniGateway Seed 换机引导 | [#223](https://github.com/Phenol1145/Union/issues/223) | [#224](https://github.com/Phenol1145/Union/issues/224) | B 与 2.2 备份，联调需 F、G、I |
+| L · 性能、流量、故障与授权分组验收 | [#219](https://github.com/Phenol1145/Union/issues/219) | [#220](https://github.com/Phenol1145/Union/issues/220) | F、G、J、K、N |
 | M · 2.3 同一候选联测、文档和回退演练 | [#221](https://github.com/Phenol1145/Union/issues/221) | [#222](https://github.com/Phenol1145/Union/issues/222) | L |

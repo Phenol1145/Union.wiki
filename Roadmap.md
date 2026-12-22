@@ -50,6 +50,7 @@
 
 计划在 2.2 完成交付且 [#147](https://github.com/Phenol1145/Union/issues/147) 通过后推进，发布日期待定。
 
+- **[UniGateway Seed 换机引导](https://github.com/Phenol1145/Union/wiki/Gateway-Seed)。** 在旧设备一键选择全部可导出凭据，统一确认后将设置和所选凭据存入单个加密文件。新设备只需安装 UniGateway 即可先离线恢复，再重连主库。[实现 #223](https://github.com/Phenol1145/Union/issues/223) · [独立验收 #224](https://github.com/Phenol1145/Union/issues/224)。
 - **主库可放在自己的云盘、移动硬盘或 U 盘。** 先取小索引，再按查询读取图、张量和证据分片。可选择离线范围，换机重新授权。按对象取片与普通同步目录分别验收。
 - **GraphDB 与 TensorDB 共用一个提交。** 自建图查询和张量分块，与成熟后端对照，实测通过后再决定默认启用范围。
 - **两类证明扩展。** 可以用 Lean 复核领域规则，也可按库显式指定独立内核。库中记录的默认选择不会在新设备上自动执行。
