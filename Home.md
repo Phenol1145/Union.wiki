@@ -15,6 +15,7 @@ Union 把资料检索、表格、导图、文献批注和计算任务放在同�
 | 了解桌宠、鼠标跟随、语音和 Computer Use 的权限设计 | [Union 2.2 · UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine) · [2.2 里程碑](https://github.com/Phenol1145/Union/milestone/1) |
 | 把偏好和允许迁移的凭据带到新设备 | [UniGateway Seed 换机引导](https://github.com/Phenol1145/Union/wiki/Gateway-Seed) · 2.3 规划 |
 | 将库放入个人云盘或移动硬盘，按需取片并为不同库选择证明内核 | [便携主库与证明内核](https://github.com/Phenol1145/Union/wiki/Portable-Library) · [2.3 里程碑](https://github.com/Phenol1145/Union/milestone/3) |
+| 从本机提交科研计算，断线后查回远程作业 | [分布式工作流与计算资源管理](https://github.com/Phenol1145/Union/wiki/Distributed-Workflows) · [2.4 里程碑](https://github.com/Phenol1145/Union/milestone/4) |
 | 了解一个大学生和 AI 如何一起做这个项目 | [我和 AI 是怎么开发 Union 的](https://github.com/Phenol1145/Union/wiki/How-Union-Is-Built) |
 
 ## 先分清管理和编辑

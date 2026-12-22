@@ -51,7 +51,7 @@
 
 桌宠只接收有限的状态事件。可采用蓝绿 U 和星环作为默认形象，平时安静，完成时短暂点亮，点开才展示结果。减少动态效果时使用静态标记。录音、观察、输入控制和停止入口由独立的本机界面呈现。换皮肤、隐藏角色或停用模型都不能遮蔽这些提示。具体造型、素材格式与实现语言仍可调整。
 
-2.2 用已授权的本机示例验证这些原则，无需等待后续的远程计算。落点见[跨引擎委托 #174](https://github.com/Phenol1145/Union/issues/174)、[急停 #171](https://github.com/Phenol1145/Union/issues/171)、[分权复验 #158](https://github.com/Phenol1145/Union/issues/158)和[候选联测 #180](https://github.com/Phenol1145/Union/issues/180)。
+2.2 用已授权的本机示例验证这些原则，无需等待[2.4 远程计算](https://github.com/Phenol1145/Union/wiki/Distributed-Workflows)。落点见[跨引擎委托 #174](https://github.com/Phenol1145/Union/issues/174)、[急停 #171](https://github.com/Phenol1145/Union/issues/171)、[分权复验 #158](https://github.com/Phenol1145/Union/issues/158)和[候选联测 #180](https://github.com/Phenol1145/Union/issues/180)。
 
 ## 同一个桌宠，四种不同的选择
 

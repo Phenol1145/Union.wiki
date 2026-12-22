@@ -9,6 +9,7 @@
 - [2.2 常驻交互引擎](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)
 - [2.3 里程碑](https://github.com/Phenol1145/Union/milestone/3) · [便携主库与证明内核](https://github.com/Phenol1145/Union/wiki/Portable-Library)
 - [UniGateway Seed 换机引导](https://github.com/Phenol1145/Union/wiki/Gateway-Seed)
+- [2.4 里程碑](https://github.com/Phenol1145/Union/milestone/4) · [分布式工作流与计算资源管理](https://github.com/Phenol1145/Union/wiki/Distributed-Workflows)
 - [我和 AI 是怎么开发 Union 的](https://github.com/Phenol1145/Union/wiki/How-Union-Is-Built)
 - [反馈问题或建议](https://github.com/Phenol1145/Union/issues/new/choose)
 - [反馈指南](https://github.com/Phenol1145/Union/blob/main/CONTRIBUTING.md)

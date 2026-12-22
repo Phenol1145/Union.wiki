@@ -14,6 +14,7 @@
 | [2.1 计划](https://github.com/Phenol1145/Union/milestone/2) | 从 UniGateway 开始，可只用命令行，也可分别选装管理界面和完整的 Union 独立工作台。VS Code 计划改成一个宿主按需加载子插件。 |
 | [2.2 计划](https://github.com/Phenol1145/Union/milestone/1) | [UniGateway 自有钥匙串](https://github.com/Phenol1145/Union/wiki/Gateway-Credentials)管理 API Key 和邮件凭据，可选系统快捷解锁。[UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine) 负责桌宠、指针、语音和受控桌面操作。两者可独立使用。 |
 | [2.3 计划](https://github.com/Phenol1145/Union/milestone/3) | [便携主库与证明内核](https://github.com/Phenol1145/Union/wiki/Portable-Library)让图和张量共用版本，按需从个人云盘或移动介质读取分片。支持 Lean 扩展和按库选择的独立内核。[UniGateway Seed 换机引导](https://github.com/Phenol1145/Union/wiki/Gateway-Seed)可在新设备恢复设置与允许导出的凭据。 |
+| [2.4 计划](https://github.com/Phenol1145/Union/milestone/4) | [分布式工作流与计算资源管理](https://github.com/Phenol1145/Union/wiki/Distributed-Workflows)让同一工作流按节点选择本地、SSH、远端 UniFlowEngine 或 Slurm。对话与执行分开，受理、计算完成和入库分别确认。 |
 
 ## 一次操作由谁处理
 

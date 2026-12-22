@@ -2,7 +2,7 @@
 
 [返回首页](https://github.com/Phenol1145/Union/wiki) · [安装已发布的 2.0.0](https://github.com/Phenol1145/Union/wiki/Installation) · [实现总览 #63](https://github.com/Phenol1145/Union/issues/63) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
 
-**按 2.1、2.2、2.3 的顺序交付。** 先复核上个版本的实际交付，再开始下一版实现。 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
+**按 2.1、2.2、2.3、2.4 的顺序交付。** 先复核上个版本的实际交付，再开始下一版实现。 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
 
 每个计划版本各有一份里程碑，包含 Gemini 实现与 GPT 独立验收的所有层级。[常开总览 #63](https://github.com/Phenol1145/Union/issues/63) 跨版本保留。详见[版本管理规则](https://github.com/Phenol1145/Union/blob/main/COLLABORATION.md#每个版本使用一个里程碑)。
 
@@ -54,6 +54,16 @@
 - **主库可放在自己的云盘、移动硬盘或 U 盘。** 先取小索引，再按查询读取图、张量和证据分片。可选择离线范围，换机重新授权。按对象取片与普通同步目录分别验收。
 - **GraphDB 与 TensorDB 共用一个提交。** 自建图查询和张量分块，与成熟后端对照，实测通过后再决定默认启用范围。
 - **两类证明扩展。** 可以用 Lean 复核领域规则，也可按库显式指定独立内核。库中记录的默认选择不会在新设备上自动执行。
+
+## Union 2.4 · 分布式工作流与计算资源管理
+
+[2.4 里程碑](https://github.com/Phenol1145/Union/milestone/4) · [Gemini 实现 #228](https://github.com/Phenol1145/Union/issues/228) · [GPT 独立验收 #229](https://github.com/Phenol1145/Union/issues/229) · [分布式工作流与计算资源管理](https://github.com/Phenol1145/Union/wiki/Distributed-Workflows)
+
+在 2.3 实际交付、[#196](https://github.com/Phenol1145/Union/issues/196) 通过并核准开工记录后开发。发布日期待定。
+
+- **先验算一次短任务。** 在 UniLab 或 CLI 固定输入，选择本地或已授权 SSH 工作站。对照数据、传输范围和回执。[首条路径 #242](https://github.com/Phenol1145/Union/issues/242) · [独立复验 #243](https://github.com/Phenol1145/Union/issues/243)。
+- **再支持长任务。** 并行接入[远端 UniFlowEngine](https://github.com/Phenol1145/Union/issues/244)、[Slurm 调度](https://github.com/Phenol1145/Union/issues/246)和[多入口交互](https://github.com/Phenol1145/Union/issues/248)。远端受理、计算完成与结果入库分别显示，失联不自动重派。
+- **最后验证跨设备与回退。** 新设备重新核对目标和权限，再查回可追溯的作业。按平台和后端分别登记实测范围、资源开销与恢复结果。
 
 ## 参与反馈
 
