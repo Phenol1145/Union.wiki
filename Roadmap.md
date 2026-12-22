@@ -2,7 +2,7 @@
 
 [返回首页](https://github.com/Phenol1145/Union/wiki) · [安装已发布的 2.0.0](https://github.com/Phenol1145/Union/wiki/Installation) · [实现总览 #63](https://github.com/Phenol1145/Union/issues/63) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
 
-**先交付 2.1，再开发 2.2。** 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
+**按 2.1、2.2、2.3 的顺序交付。** 先复核上个版本的实际交付，再开始下一版实现。 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
 
 每个计划版本各有一份里程碑，包含 Gemini 实现与 GPT 独立验收的所有层级。[常开总览 #63](https://github.com/Phenol1145/Union/issues/63) 跨版本保留。详见[版本管理规则](https://github.com/Phenol1145/Union/blob/main/COLLABORATION.md#每个版本使用一个里程碑)。
 
@@ -43,6 +43,16 @@
 - **UniGateway 前端选择**　在交互式启动时，如果尚未安装图形前端，即使引擎已经就绪，也会提示一次。可以选择管理 UI、Union 独立工作台、VS Code 扩展，或选择“继续使用命令行，不再提示”。之后可主动改选。安装前会请求确认。无桌面环境、脚本和健康检查不会等待输入。[实现 #193](https://github.com/Phenol1145/Union/issues/193) · [专题验收 #194](https://github.com/Phenol1145/Union/issues/194)。
 - **[UniGateway 凭据管理](https://github.com/Phenol1145/Union/wiki/Gateway-Credentials)**　自有加密库存储 API Key 与邮箱凭据，用户按设备选择是否使用系统快捷解锁。没有交互引擎也能管理凭据。[实现 #181](https://github.com/Phenol1145/Union/issues/181) · [专题验收 #182](https://github.com/Phenol1145/Union/issues/182)。
 - **[UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)**　先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。交互引擎不能替用户解锁凭据库。[实现 #146](https://github.com/Phenol1145/Union/issues/146) · [专题验收入口](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine#怎样排期)。
+
+## Union 2.3 · 便携分片主库与自定义证明内核
+
+[2.3 里程碑](https://github.com/Phenol1145/Union/milestone/3) · [Gemini 实现 #195](https://github.com/Phenol1145/Union/issues/195) · [GPT 独立验收 #196](https://github.com/Phenol1145/Union/issues/196) · [便携主库与证明内核](https://github.com/Phenol1145/Union/wiki/Portable-Library)
+
+计划在 2.2 完成交付且 [#147](https://github.com/Phenol1145/Union/issues/147) 通过后推进，发布日期待定。
+
+- **主库可放在自己的云盘、移动硬盘或 U 盘。** 先取小索引，再按查询读取图、张量和证据分片。可选择离线范围，换机重新授权。按对象取片与普通同步目录分别验收。
+- **GraphDB 与 TensorDB 共用一个提交。** 自建图查询和张量分块，与成熟后端对照，实测通过后再决定默认启用范围。
+- **两类证明扩展。** 可以用 Lean 复核领域规则，也可按库显式指定独立内核。库中记录的默认选择不会在新设备上自动执行。
 
 ## 参与反馈
 
