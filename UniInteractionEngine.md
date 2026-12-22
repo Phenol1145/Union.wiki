@@ -4,6 +4,8 @@
 
 [架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features) · [Gemini 实现总单 #146](https://github.com/Phenol1145/Union/issues/146) · [GPT 独立验收 #147](https://github.com/Phenol1145/Union/issues/147)
 
+同版的 [UniGateway 凭据管理](https://github.com/Phenol1145/Union/wiki/Gateway-Credentials)独立运行。交互引擎无权代填主密码、解锁凭据库或读取保存的密钥。
+
 ## 为什么单独做一个引擎
 
 如果我只想让桌宠跟着鼠标走，关掉编辑器后它应该还在。让它跟随鼠标也用不着知道屏幕上写了什么，更用不着替我点击。把交互单独放进可选进程，就能分别决定它什么时候运行、能感知什么、能执行什么。
@@ -46,7 +48,7 @@
 
 | 专题 | Gemini 实现 | GPT 验收 |
 | --- | --- | --- |
-| A · 2.1 交付核对与交互引擎开工条件 | [#148](https://github.com/Phenol1145/Union/issues/148) | [#156](https://github.com/Phenol1145/Union/issues/156) |
+| A · 2.1 交付核对与 2.2 开工条件 | [#148](https://github.com/Phenol1145/Union/issues/148) | [#156](https://github.com/Phenol1145/Union/issues/156) |
 | B · 独立进程、按需安装和低功耗常驻 | [#149](https://github.com/Phenol1145/Union/issues/149) | [#157](https://github.com/Phenol1145/Union/issues/157) |
 | C · 独立授权、紧急停止与隐私保护 | [#150](https://github.com/Phenol1145/Union/issues/150) | [#158](https://github.com/Phenol1145/Union/issues/158) |
 | D · 桌宠与鼠标跟随 | [#151](https://github.com/Phenol1145/Union/issues/151) | [#159](https://github.com/Phenol1145/Union/issues/159) |

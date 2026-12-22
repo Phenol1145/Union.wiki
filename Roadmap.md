@@ -4,7 +4,11 @@
 
 **先交付 2.1，再开发 2.2。** 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
 
+每个计划版本各有一份里程碑，包含 Gemini 实现与 GPT 独立验收的所有层级。[常开总览 #63](https://github.com/Phenol1145/Union/issues/63) 跨版本保留。详见[版本管理规则](https://github.com/Phenol1145/Union/blob/main/COLLABORATION.md#每个版本使用一个里程碑)。
+
 ## Union 2.1 · 从 UniGateway 开始
+
+[2.1 里程碑](https://github.com/Phenol1145/Union/milestone/2) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
 
 2.0.0 已有命令行和本机管理网页，两者随同一个包交付。用户在 VS Code 中仍按需安装多个扩展。2.1 计划把首次下载、组件选择和后续恢复连起来，让用户只安装自己要用的部分。
 
@@ -32,11 +36,12 @@
 
 计划按同一提交和候选包核对必要测试。未运行、被跳过或没有真实宿主的项目须注明原因。Gemini 可直接提交并用完整 SHA 回链议题，负责实现、举证与修复。GPT / Codex 在独立验收单记录复验结果。
 
-## Union 2.2 · UniInteractionEngine
+## Union 2.2 · 交互引擎与凭据管理
 
-[2.2 里程碑](https://github.com/Phenol1145/Union/milestone/1)跟踪[独立交互引擎](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)的实现与验收。发布日期待定。只有 2.1 完成交付、[首轮验收 #64](https://github.com/Phenol1145/Union/issues/64) 明确通过并核对交付记录后，才进入实现。先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。安装 2.1 不会启动这项服务。
+[2.2 里程碑](https://github.com/Phenol1145/Union/milestone/1) · [独立验收 #147](https://github.com/Phenol1145/Union/issues/147)。发布日期待定。只有 2.1 完成交付、[首轮验收 #64](https://github.com/Phenol1145/Union/issues/64) 明确通过并核对交付记录后，以下两项才进入实现。
 
-[Gemini 实现树 #146](https://github.com/Phenol1145/Union/issues/146) · [GPT 独立验收树 #147](https://github.com/Phenol1145/Union/issues/147)
+- **[UniGateway 凭据管理](https://github.com/Phenol1145/Union/wiki/Gateway-Credentials)**　自有加密库存储 API Key 与邮箱凭据，用户按设备选择是否使用系统快捷解锁。没有交互引擎也能管理凭据。[实现 #181](https://github.com/Phenol1145/Union/issues/181) · [专题验收 #182](https://github.com/Phenol1145/Union/issues/182)。
+- **[UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine)**　先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。交互引擎不能替用户解锁凭据库。[实现 #146](https://github.com/Phenol1145/Union/issues/146) · [专题验收入口](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine#怎样排期)。
 
 ## 参与反馈
 
