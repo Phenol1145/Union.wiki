@@ -2,7 +2,7 @@
 
 [返回首页](https://github.com/Phenol1145/Union/wiki) · [安装已发布的 2.0.0](https://github.com/Phenol1145/Union/wiki/Installation) · [实现总览 #63](https://github.com/Phenol1145/Union/issues/63) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
 
-**以下是 2.1 的目标。** 具体进度以链接中的 GitHub 议题为准，下载内容以[正式发行版](https://github.com/Phenol1145/Union/releases)为准。
+**本页先列出 2.1 的目标，末尾单列交付后的计划。** 具体进度以链接中的 GitHub 议题为准，下载内容以[正式发行版](https://github.com/Phenol1145/Union/releases)为准。当前功能请看[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
 
 ## 从 UniGateway 开始
 
@@ -31,6 +31,12 @@
 | [安全](https://github.com/Phenol1145/Union/issues/120) | 授权与撤销、工作区隔离、包完整性、日志脱敏和自动化权限 |
 
 计划按同一提交和候选包核对必要测试。未运行、被跳过或没有真实宿主的项目须注明原因。Gemini 可直接提交并用完整 SHA 回链议题，负责实现、举证与修复。GPT / Codex 在独立验收单记录复验结果。
+
+## 2.1 交付之后
+
+[UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine) 是最后安排开发的独立交互引擎。只有 2.1 完成交付、[首轮验收 #64](https://github.com/Phenol1145/Union/issues/64) 明确通过并核对交付记录后，才进入实现。先验证低功耗待命和权限隔离，再提供桌宠、鼠标跟随与语音，最后验证 Computer Use。安装 2.1 不会启动这项服务。
+
+[Gemini 实现树 #146](https://github.com/Phenol1145/Union/issues/146) · [GPT 独立验收树 #147](https://github.com/Phenol1145/Union/issues/147)
 
 ## 参与反馈
 
