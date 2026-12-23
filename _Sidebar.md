@@ -3,6 +3,8 @@
 - [首页](https://github.com/Phenol1145/Union/wiki)
 - [架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)
 - [安装与回退](https://github.com/Phenol1145/Union/wiki/Installation)
+- [2.1.0-rc.1 预发行](https://github.com/Phenol1145/Union/releases/tag/v2.1.0-rc.1) · [隔离试用与回退](https://github.com/Phenol1145/Union/wiki/RC-2.1.0-rc.1)
+- [发行规则](https://github.com/Phenol1145/Union/blob/main/docs/guide/release-policy.md) · [2.1.1 维护版](https://github.com/Phenol1145/Union/milestone/5)
 - [发布路线图](https://github.com/Phenol1145/Union/wiki/Roadmap)
 - [2.1 里程碑](https://github.com/Phenol1145/Union/milestone/2) · [2.2 里程碑](https://github.com/Phenol1145/Union/milestone/1)
 - [2.2 凭据管理](https://github.com/Phenol1145/Union/wiki/Gateway-Credentials)

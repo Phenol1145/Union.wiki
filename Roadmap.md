@@ -2,15 +2,21 @@
 
 [返回首页](https://github.com/Phenol1145/Union/wiki) · [安装已发布的 2.0.0](https://github.com/Phenol1145/Union/wiki/Installation) · [实现总览 #63](https://github.com/Phenol1145/Union/issues/63) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
 
-**按 2.1、2.2、2.3、2.4 的顺序交付。** 先复核上个版本的实际交付，再开始下一版实现。 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
+**主版本计划按 2.1、2.2、2.3、2.4 的顺序交付。** 次版本的维护任务单独管理。 先复核上个版本的实际交付，再开始下一版实现。 在 [GitHub 里程碑](https://github.com/Phenol1145/Union/milestones)中跟踪版本范围与议题完成率。已发布的安装包请看[正式发行版](https://github.com/Phenol1145/Union/releases)，当前功能见[架构与功能](https://github.com/Phenol1145/Union/wiki/Architecture-and-Features)。
 
 每个计划版本各有一份里程碑，包含 Gemini 实现与 GPT 独立验收的所有层级。[常开总览 #63](https://github.com/Phenol1145/Union/issues/63) 跨版本保留。详见[版本管理规则](https://github.com/Phenol1145/Union/blob/main/COLLABORATION.md#每个版本使用一个里程碑)。
+
+## 当前发行状态
+
+- 日常使用请选 [2.0.0 稳定版](https://github.com/Phenol1145/Union/releases/tag/v2.0.0)。Apple Silicon Mac 可选 [2.1.0-rc.1 预发行](https://github.com/Phenol1145/Union/releases/tag/v2.1.0-rc.1) · [隔离试用与回退](https://github.com/Phenol1145/Union/wiki/RC-2.1.0-rc.1)。下载物复验见 [#260](https://github.com/Phenol1145/Union/issues/260)。
+- 依据[发行规则](https://github.com/Phenol1145/Union/blob/main/docs/guide/release-policy.md)，Alpha 核对构建、安装、运行与基本数据保护。Beta 和 RC 须通过范围内的核心路径、安装和安全回退验证，披露已知限制。Stable 需对承诺组合执行真实升级、数据保留与回退验证。预发行继续使用 2.1 里程碑，保留 2.2 的正式交付前置。
+- 数据、越权、凭据和安全恢复问题阻断受影响范围。单轮性能波动或额外 CI 入口缺少演练须记录跟踪。未验证的平台暂不公布为受支持。
 
 ## Union 2.1 · 从 UniGateway 开始
 
 [2.1 里程碑](https://github.com/Phenol1145/Union/milestone/2) · [独立验收 #64](https://github.com/Phenol1145/Union/issues/64)
 
-2.0.0 已有命令行和本机管理网页，两者随同一个包交付。用户在 VS Code 中仍按需安装多个扩展。2.1 计划把首次下载、组件选择和后续恢复连起来，让用户只安装自己要用的部分。
+2.0.0 已有命令行和本机管理网页，两者随同一个包交付。用户在 VS Code 中仍按需安装多个扩展。2.1 将首次下载、组件选择和后续恢复连起来，让用户只安装自己要用的部分。
 
 | 入口 | 2.1 计划支持的工作 |
 | --- | --- |
@@ -21,7 +27,7 @@
 
 两个界面互相独立。用户可以只用 CLI、加装任一界面，或同时安装两者。工作台使用业务权限，管理界面使用管理权限。关闭或移除界面时，后台任务应继续运行。
 
-[首次引导 #112](https://github.com/Phenol1145/Union/issues/112) 覆盖用户手中只有初始下载物的情况，包括离线、已有实例、中途退出和恢复。[分包交付 #100](https://github.com/Phenol1145/Union/issues/100) 负责验证旧版迁移与回退。[多平台适配 #113](https://github.com/Phenol1145/Union/issues/113) 跟踪 macOS、Windows 和 Linux 各架构的实际运行情况。
+[首次引导 #112](https://github.com/Phenol1145/Union/issues/112) 覆盖用户手中只有初始下载物的情况，包括离线、已有实例、中途退出和恢复。[分包交付 #100](https://github.com/Phenol1145/Union/issues/100) 负责验证旧版迁移与回退。[多平台适配 #113](https://github.com/Phenol1145/Union/issues/113) 汇总支持矩阵与 Apple Silicon Mac 实机记录，扩展平台见 2.1.1。
 
 ### 验证顺序
 
@@ -34,7 +40,23 @@
 | [性能](https://github.com/Phenol1145/Union/issues/119) | 相同环境下比较启动、响应、吞吐和资源占用 |
 | [安全](https://github.com/Phenol1145/Union/issues/120) | 授权与撤销、工作区隔离、包完整性、日志脱敏和自动化权限 |
 
-计划按同一提交和候选包核对必要测试。未运行、被跳过或没有真实宿主的项目须注明原因。Gemini 可直接提交并用完整 SHA 回链议题，负责实现、举证与修复。GPT / Codex 在独立验收单记录复验结果。
+计划按同一提交和候选包核对必要测试。未运行、被跳过或没有真实宿主的项目须注明原因。Gemini 可直接提交并用完整 SHA 回链议题，负责实现和自测。GPT / Codex 负责独立复验、修复及复测，在验收单记录实际结果。
+
+## Union 2.1.1 · 兼容性与可靠性维护
+
+[2.1.1 维护版](https://github.com/Phenol1145/Union/milestone/5) · [Gemini 实现 #258](https://github.com/Phenol1145/Union/issues/258) · [GPT 独立验收 #259](https://github.com/Phenol1145/Union/issues/259)
+
+接续 2.1.0 正式版交付。扩展平台须各自通过原生安装、升级与恢复验收。维护项若影响承诺的数据安全、权限或核心功能，立即回到 [#64](https://github.com/Phenol1145/Union/issues/64) 重新裁决。
+
+| 维护项 | 实现 | 复验 |
+| --- | --- | --- |
+| Intel Mac、Windows、Linux | [#261](https://github.com/Phenol1145/Union/issues/261)、[#143](https://github.com/Phenol1145/Union/issues/143)、[#144](https://github.com/Phenol1145/Union/issues/144) | [#268](https://github.com/Phenol1145/Union/issues/268) |
+| macOS 下 UniFlowEngine 的轮询吞吐量 | [#262](https://github.com/Phenol1145/Union/issues/262) | [#269](https://github.com/Phenol1145/Union/issues/269) |
+| CI 手动、定时和共享契约变更演练 | [#263](https://github.com/Phenol1145/Union/issues/263) | [#270](https://github.com/Phenol1145/Union/issues/270) |
+| VS Code 1.85 偶发退出异常 | [#264](https://github.com/Phenol1145/Union/issues/264) | [#271](https://github.com/Phenol1145/Union/issues/271) |
+| 窗口交互、文档批注与离线重试 | [#265](https://github.com/Phenol1145/Union/issues/265) | [#272](https://github.com/Phenol1145/Union/issues/272) |
+| 工作台跨端交接与备份范围 | [#266](https://github.com/Phenol1145/Union/issues/266) | [#273](https://github.com/Phenol1145/Union/issues/273) |
+| 磁盘不足与远端恢复演练 | [#267](https://github.com/Phenol1145/Union/issues/267) | [#274](https://github.com/Phenol1145/Union/issues/274) |
 
 ## Union 2.2 · 交互引擎、凭据管理与前端选择
 

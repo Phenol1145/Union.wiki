@@ -6,10 +6,12 @@ Union 把资料检索、表格、导图、文献批注和计算任务放在同�
 
 | 我想做什么 | 从这里开始 |
 | --- | --- |
+| 在 Apple 芯片 Mac 上单独试用新版本 | [2.1.0-rc.1 预发行](https://github.com/Phenol1145/Union/releases/tag/v2.1.0-rc.1) · [隔离试用与回退](https://github.com/Phenol1145/Union/wiki/RC-2.1.0-rc.1) |
 | 在 Apple 芯片 Mac 上启动两个引擎 | [下载 UniGateway 2.0.0](https://github.com/Phenol1145/Union/releases/tag/v2.0.0)，解压后双击 `UniGateway.command`，选择“科研计算” |
 | 在 VS Code 里编辑导图、使用表格或恢复草稿 | [安装 VSIX](https://github.com/Phenol1145/Union/wiki/Installation) · [日常编辑](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/vscode-editing.md) |
 | 了解一份资料如何变成可独立打开的文件 | [三种数据形态](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/three-forms.md) · [单元格与制品](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/unique-cells.md) |
 | 配置工作流、预览修改后再写回 | [双向工作流试点](https://github.com/Phenol1145/Union/blob/v2.0.0/docs/guide/workflow-pilot.md) · [Activepieces 联调](https://github.com/Phenol1145/Union/blob/v2.0.0/deploy/activepieces/transfer.md) |
+| 核对发行标准与已知问题 | [发行规则](https://github.com/Phenol1145/Union/blob/main/docs/guide/release-policy.md) · [2.1.1 维护版](https://github.com/Phenol1145/Union/milestone/5) |
 | 了解独立工作台、可选界面和多平台计划 | [Union 发布路线图](https://github.com/Phenol1145/Union/wiki/Roadmap) · [2.1 里程碑](https://github.com/Phenol1145/Union/milestone/2) |
 | 了解如何保管 API Key 和邮箱凭据，何时会使用系统钥匙串 | [UniGateway 凭据管理 · 2.2 规划](https://github.com/Phenol1145/Union/wiki/Gateway-Credentials) |
 | 了解桌宠、鼠标跟随、语音和 Computer Use 的权限设计 | [Union 2.2 · UniInteractionEngine](https://github.com/Phenol1145/Union/wiki/UniInteractionEngine) · [2.2 里程碑](https://github.com/Phenol1145/Union/milestone/1) |
